@@ -11,6 +11,7 @@ interface SearchWidgetProps {
   initialAdults?: number;
   initialChildren?: number;
   initialRooms?: number;
+  compact?: boolean;
   className?: string;
 }
 
@@ -20,6 +21,7 @@ export default function SearchWidget({
   initialAdults = 2,
   initialChildren = 0,
   initialRooms = 1,
+  compact = false,
   className = "",
 }: SearchWidgetProps) {
   const router = useRouter();
