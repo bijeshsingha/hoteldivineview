@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" width="100%" height="100%">
+  <!-- HDV Oval Emblem -->
+  <g transform="translate(10, 5)">
+    <!-- Outer Gold Ring -->
+    <ellipse cx="65" cy="65" rx="64" ry="46" fill="#D2B57B" stroke="#A88B4B" stroke-width="2"/>
+    <!-- Inner Gold Ring Line -->
+    <ellipse cx="65" cy="65" rx="60" ry="42" fill="#FAF6ED" stroke="#8C6F2D" stroke-width="1.5"/>
+    <!-- White Oval Center -->
+    <ellipse cx="65" cy="65" rx="55" ry="37" fill="#FFFFFF"/>
+    
+    <!-- HDV Monogram (Precise Geometric Paths) -->
+    <g fill="#7A1B28" stroke="#4A0E16" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- 'H' Left Leg -->
+      <polygon points="40,32 50,32 35,98 25,98"/>
+      <!-- 'H' Crossbar -->
+      <polygon points="38,55 60,55 58,66 36,66"/>
+      <!-- 'D' Loop & 'H' Right Leg Interlock -->
+      <path d="M 56,42 L 78,42 C 88,42 94,48 91,62 C 89,74 81,85 68,85 L 48,85 L 52,68 L 68,68 C 73,68 76,64 77,59 C 78,54 75,52 70,52 L 58,52 Z"/>
+      <!-- 'V' Letter -->
+      <polygon points="86,32 96,32 75,102 65,102 68,82 76,82"/>
+    </g>
+  </g>
+
+  <!-- Vertical Divider Line -->
+  <line x1="150" y1="20" x2="150" y2="120" stroke="#E6D9CB" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Brand Typography -->
+  <g transform="translate(165, 10)">
+    <!-- 'HOTEL' Small Cap -->
+    <text x="0" y="32" font-family="'Geist', 'Inter', -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#7A2338">
+      HOTEL
+    </text>
+    
+    <!-- 'DIVINE VIEW' Bold Headline -->
+    <text x="0" y="72" font-family="'Newsreader', 'Playfair Display', Georgia, serif" font-size="34" font-weight="800" letter-spacing="-0.5" fill="#261F1F">
+      DIVINE VIEW
+    </text>
+    
+    <!-- Tagline: 'Your Stay in North East' -->
+    <text x="0" y="98" font-family="'Newsreader', 'Playfair Display', Georgia, serif" font-size="16" font-style="italic" font-weight="500" fill="#B18A4B" letter-spacing="0.2">
+      Your Stay in North east
+    </text>
+  </g>
+</svg>
