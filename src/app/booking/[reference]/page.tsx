@@ -51,7 +51,7 @@ export default function BookingConfirmationPage() {
 
       // 2. Try Server API Lookup
       try {
-        const res = await fetch(`/api/pms/bookings/${encodeURIComponent(reference)}`);
+        const res = await fetch(`/api/pms/bookings/lookup?query=${encodeURIComponent(reference)}`);
         if (res.ok) {
           const data = await res.json();
           if (data.success && data.booking) {
